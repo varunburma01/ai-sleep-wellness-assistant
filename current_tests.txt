@@ -1,0 +1,36 @@
+Command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python test_assistant.py
+Exit code: 0
+{
+  "passed": 50,
+  "total": 50,
+  "pass_rate_pct": 100.0,
+  "by_category": {
+    "api_json": {
+      "passed": 5,
+      "total": 5
+    },
+    "failure": {
+      "passed": 10,
+      "total": 10
+    },
+    "history": {
+      "passed": 10,
+      "total": 10
+    },
+    "request": {
+      "passed": 15,
+      "total": 15
+    },
+    "validation": {
+      "passed": 10,
+      "total": 10
+    }
+  },
+  "mode": "Mocked providers and HTTP responses; no real AI call. Does not measure generated-answer relevance, semantic context retention, latency or medical correctness."
+}
+
+..................................................
+----------------------------------------------------------------------
+Ran 50 tests in 0.003s
+
+OK

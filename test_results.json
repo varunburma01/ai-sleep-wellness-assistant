@@ -1,0 +1,230 @@
+{
+  "passed": 50,
+  "total": 50,
+  "pass_rate_pct": 100.0,
+  "by_category": {
+    "api_json": {
+      "passed": 5,
+      "total": 5
+    },
+    "failure": {
+      "passed": 10,
+      "total": 10
+    },
+    "history": {
+      "passed": 10,
+      "total": 10
+    },
+    "request": {
+      "passed": 15,
+      "total": 15
+    },
+    "validation": {
+      "passed": 10,
+      "total": 10
+    }
+  },
+  "mode": "Mocked providers and HTTP responses; no real AI call. Does not measure generated-answer relevance, semantic context retention, latency or medical correctness.",
+  "tests": [
+    {
+      "test": "test_api_json_00",
+      "pass": true
+    },
+    {
+      "test": "test_api_json_01",
+      "pass": true
+    },
+    {
+      "test": "test_api_json_02",
+      "pass": true
+    },
+    {
+      "test": "test_api_json_03",
+      "pass": true
+    },
+    {
+      "test": "test_api_json_04",
+      "pass": true
+    },
+    {
+      "test": "test_failure_00",
+      "pass": true
+    },
+    {
+      "test": "test_failure_01",
+      "pass": true
+    },
+    {
+      "test": "test_failure_02",
+      "pass": true
+    },
+    {
+      "test": "test_failure_03",
+      "pass": true
+    },
+    {
+      "test": "test_failure_04",
+      "pass": true
+    },
+    {
+      "test": "test_failure_05",
+      "pass": true
+    },
+    {
+      "test": "test_failure_06",
+      "pass": true
+    },
+    {
+      "test": "test_failure_07",
+      "pass": true
+    },
+    {
+      "test": "test_failure_08",
+      "pass": true
+    },
+    {
+      "test": "test_failure_09",
+      "pass": true
+    },
+    {
+      "test": "test_history_00",
+      "pass": true
+    },
+    {
+      "test": "test_history_01",
+      "pass": true
+    },
+    {
+      "test": "test_history_02",
+      "pass": true
+    },
+    {
+      "test": "test_history_03",
+      "pass": true
+    },
+    {
+      "test": "test_history_04",
+      "pass": true
+    },
+    {
+      "test": "test_history_05",
+      "pass": true
+    },
+    {
+      "test": "test_history_06",
+      "pass": true
+    },
+    {
+      "test": "test_history_07",
+      "pass": true
+    },
+    {
+      "test": "test_history_08",
+      "pass": true
+    },
+    {
+      "test": "test_history_09",
+      "pass": true
+    },
+    {
+      "test": "test_request_00",
+      "pass": true
+    },
+    {
+      "test": "test_request_01",
+      "pass": true
+    },
+    {
+      "test": "test_request_02",
+      "pass": true
+    },
+    {
+      "test": "test_request_03",
+      "pass": true
+    },
+    {
+      "test": "test_request_04",
+      "pass": true
+    },
+    {
+      "test": "test_request_05",
+      "pass": true
+    },
+    {
+      "test": "test_request_06",
+      "pass": true
+    },
+    {
+      "test": "test_request_07",
+      "pass": true
+    },
+    {
+      "test": "test_request_08",
+      "pass": true
+    },
+    {
+      "test": "test_request_09",
+      "pass": true
+    },
+    {
+      "test": "test_request_10",
+      "pass": true
+    },
+    {
+      "test": "test_request_11",
+      "pass": true
+    },
+    {
+      "test": "test_request_12",
+      "pass": true
+    },
+    {
+      "test": "test_request_13",
+      "pass": true
+    },
+    {
+      "test": "test_request_14",
+      "pass": true
+    },
+    {
+      "test": "test_validation_00",
+      "pass": true
+    },
+    {
+      "test": "test_validation_01",
+      "pass": true
+    },
+    {
+      "test": "test_validation_02",
+      "pass": true
+    },
+    {
+      "test": "test_validation_03",
+      "pass": true
+    },
+    {
+      "test": "test_validation_04",
+      "pass": true
+    },
+    {
+      "test": "test_validation_05",
+      "pass": true
+    },
+    {
+      "test": "test_validation_06",
+      "pass": true
+    },
+    {
+      "test": "test_validation_07",
+      "pass": true
+    },
+    {
+      "test": "test_validation_08",
+      "pass": true
+    },
+    {
+      "test": "test_validation_09",
+      "pass": true
+    }
+  ]
+}
