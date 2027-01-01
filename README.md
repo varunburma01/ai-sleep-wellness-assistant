@@ -13,3 +13,6 @@ Run `python test_assistant.py` (stdlib only). See `current_tests.txt` and `test_
 
 ## Limitations
 A mock provider deliberately does not generate real advice. Optional live mode is not evaluated or safety-certified. UI smoke tests from earlier work are historical, not a new deployment. Do not use for diagnosis. Candidate should reproduce and extend tests before claiming independent implementation.
+
+## Engineering guide
+See [engineering and reproduction guide](ENGINEERING.md) for CI, container usage, and release gates.
