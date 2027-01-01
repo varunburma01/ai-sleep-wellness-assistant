@@ -63,6 +63,16 @@ for i, payload in enumerate([valid('Mock model text'),valid('  trimmed text  '),
             self.assertEqual(a.history,[])
     add('api_json',i,check)
 
+# Additional malformed output structures must not modify conversation state.
+for i, payload in enumerate([{'output':None}, {'output':[None]}, valid(42), valid(None)]):
+    def check(self, data=payload):
+        def opener(req, timeout):
+            return io.BytesIO(json.dumps(data).encode())
+        a=WellnessAssistant(OpenAIProvider('not-a-real-key','test-model',opener))
+        with self.assertRaises(ProviderError): a.ask('question')
+        self.assertEqual(a.history,[])
+    add('api_json_edge', i, check)
+
 class RecordingResult(unittest.TextTestResult):
     def __init__(self,*args,**kwargs): super().__init__(*args,**kwargs); self.rows=[]
     def addSuccess(self,test): super().addSuccess(test); self.rows.append({'test':test._testMethodName,'pass':True})

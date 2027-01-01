@@ -16,6 +16,8 @@ def parse_response(data):
     try:
         chunks=[c['text'] for item in data['output'] if item.get('type')=='message'
                 for c in item.get('content',[]) if c.get('type')=='output_text']
+        if not all(isinstance(chunk, str) for chunk in chunks):
+            raise ValueError('invalid text chunk')
         text='\n'.join(chunks).strip()
         if not text: raise ValueError('empty response')
         return text

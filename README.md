@@ -9,7 +9,7 @@ Python 3.12. `python -m pip install -r requirements.txt`, then `python -m stream
 `app.py` → `WellnessAssistant` (bounded input/history + transactional turn updates) → mock or optional HTTP JSON provider. Failed responses cannot append a partial turn. `test_assistant.py` injects fake providers and mocked HTTP responses; no external calls.
 
 ## Tests
-Run `python test_assistant.py` (stdlib only). See `current_tests.txt` and `test_results.json` for a fresh exact result. 50 tests exercise successful requests (15), invalid inputs (10), history handling (10), provider failure (10), and API JSON parsing (5). Passing tests measure software behavior only, NOT live LLM answer accuracy, medical correctness, response relevance or production performance.
+Run `python test_assistant.py` (stdlib only). See `current_tests.txt` and `test_results.json` for a fresh exact result. 50 original tests exercise successful requests (15), invalid inputs (10), history handling (10), provider failure (10), and API JSON parsing (5). Passing tests measure software behavior only, NOT live LLM answer accuracy, medical correctness, response relevance or production performance.
 
 ## Limitations
 A mock provider deliberately does not generate real advice. Optional live mode is not evaluated or safety-certified. UI smoke tests from earlier work are historical, not a new deployment. Do not use for diagnosis. Further work: add reviewed safeguards and evaluate live responses separately.
@@ -19,3 +19,6 @@ See [engineering and reproduction guide](ENGINEERING.md) for CI, container usage
 
 ## Development note
 Development of this educational prototype included AI assistance. The mock software tests are recorded evidence; personal validation and live-provider evaluation remain separate tasks.
+
+### January 2027 parser update
+54 offline tests passed locally, including four added malformed output cases. Streamlit UI and live API results are not included in this local count.
