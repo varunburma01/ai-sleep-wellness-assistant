@@ -22,3 +22,5 @@ Development of this educational prototype included AI assistance. The mock softw
 
 ### January 2027 parser update
 54 offline tests passed locally, including four added malformed output cases. Streamlit UI and live API results are not included in this local count.
+
+Personal reproduction and extension tasks: [contribution record](https://github.com/varunburma01/portfolio-project-roadmap/blob/main/CONTRIBUTIONS.md#wellness-assistant).
